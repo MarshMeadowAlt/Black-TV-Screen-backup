@@ -2,6 +2,10 @@
 
 ---
 
+> **Backup/clone of [MarshMeadow/Black-TV-Screen](https://github.com/MarshMeadow/Black-TV-Screen)** — mirrored copy for archival; development happens on the original repo.
+
+---
+
 # 🖥️ TV Fullscreen Black Screen Mode 🖤
 
 ![black-screen-samsung-tv-1024x598-removebg-preview](https://github.com/user-attachments/assets/f47b4cb3-ea6a-4d87-ab1d-85cb1430a85d)
